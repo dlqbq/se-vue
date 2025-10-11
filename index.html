@@ -10,7 +10,7 @@
 <body>
     <div id="app"></div>
     <script type="module">
-        import Fuse from '/fuse.mjs'
+        // import Fuse from '/fuse.mjs'
         import { createApp, ref, defineComponent } from "/vue.esm-browser.js";
 
         const CollapsibleSection = defineComponent({
@@ -63,23 +63,23 @@
         const App = defineComponent({
             components: { CollapsibleSection },
             setup() {
-                const options = {
-                    // isCaseSensitive: false,
-                    includeScore: true,
-                    // ignoreDiacritics: false,
-                    // shouldSort: true,
-                    // includeMatches: false,
-                    findAllMatches: true,
-                    // minMatchCharLength: 1,
-                    // location: 0,
-                    // threshold: 0.6,
-                    // distance: 100,
-                    useExtendedSearch: true,
-                    // ignoreLocation: false,
-                    // ignoreFieldNorm: false,
-                    // fieldNormWeight: 1,
-                    keys: ['items.title', 'items.name', 'items.description', 'sections.items.title', 'sections.items.name', 'sections.items.description']
-                }
+                // const options = {
+                //     // isCaseSensitive: false,
+                //     includeScore: true,
+                //     // ignoreDiacritics: false,
+                //     // shouldSort: true,
+                //     // includeMatches: false,
+                //     findAllMatches: true,
+                //     // minMatchCharLength: 1,
+                //     // location: 0,
+                //     // threshold: 0.6,
+                //     // distance: 100,
+                //     useExtendedSearch: true,
+                //     // ignoreLocation: false,
+                //     // ignoreFieldNorm: false,
+                //     // fieldNormWeight: 1,
+                //     keys: ['items.title', 'items.name', 'items.description', 'sections.items.title', 'sections.items.name', 'sections.items.description']
+                // }
 
                 const data = {
                     "sections": [
@@ -136,7 +136,7 @@
                     ]
                 };
 
-                const fuse = new Fuse(data.sections, options)
+                // const fuse = new Fuse(data.sections, options)
 
                 const query = ref("");
                 const results = ref([]);
@@ -152,7 +152,7 @@
                         return;
                     }
 
-                    console.log(fuse.search(searchQuery));
+                    // console.log(fuse.search(searchQuery));
 
                     const searchResults = [];
 
